@@ -16,7 +16,7 @@ DURATION_SECONDS = 60
 POLL_SECONDS = 1
 
 # Candles pulled from MT5. Position 1 is the last completed candle.
-ANALYSIS_CANDLES = 8
+ANALYSIS_CANDLES = 6
 
 # Candles used to judge the trend leading into a pattern.
 PRIOR_TREND_CANDLES = 1
